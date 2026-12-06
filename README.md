@@ -8,19 +8,19 @@ Desgined to be as simple as possible to afford intuitive interactions, including
 Converted into an angular directive for your convenience :)
 
 ## Demo
-Click <a href="https://rawgit.com/g1eb/angular-datetime-range/master/" target="_blank">here</a> for a live demo.
+Click <a href="https://g1eb.github.io/angular-datetime-range/" target="_blank">here</a> for a live demo.
 
 ### Date range
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-range/master/images/date_range.png" alt="Angular directive datetime range input - date range" width="300px">](https://rawgit.com/g1eb/angular-datetime-range/master/)
+[<img src="images/date_range.png" alt="Angular directive datetime range input - date range" width="300px">](https://g1eb.github.io/angular-datetime-range/)
 
 ### Time range
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-range/master/images/time_range.png" alt="Angular directive datetime range input - time range" width="300px">](https://rawgit.com/g1eb/angular-datetime-range/master/)
+[<img src="images/time_range.png" alt="Angular directive datetime range input - time range" width="300px">](https://g1eb.github.io/angular-datetime-range/)
 
 ### Datetime range (collapsed state)
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-range/master/images/datetime_range_collapsed.png" alt="Angular directive datetime range input - datetime range (collapsed)" width="300px">](https://rawgit.com/g1eb/angular-datetime-range/master/)
+[<img src="images/datetime_range_collapsed.png" alt="Angular directive datetime range input - datetime range (collapsed)" width="300px">](https://g1eb.github.io/angular-datetime-range/)
 
 ### Datetime range (expanded state)
-[<img src="https://raw.githubusercontent.com/g1eb/angular-datetime-range/master/images/datetime_range_expanded.png" alt="Angular directive datetime range input - datetime range (expanded)" width="300px">](https://rawgit.com/g1eb/angular-datetime-range/master/)
+[<img src="images/datetime_range_expanded.png" alt="Angular directive datetime range input - datetime range (expanded)" width="300px">](https://g1eb.github.io/angular-datetime-range/)
 
 ## Install
 
