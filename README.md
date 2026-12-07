@@ -1,5 +1,7 @@
 # Datetime range input UI element
 
+[![Datetime range input UI element: screenshot of the live demo](social-preview.png)](https://g1eb.github.io/angular-datetime-range/)
+
 This directive is designed to provide easy and intuitive input of moment.js datetime objects.
 
 Typically this can be used to represent a start and an end datetime object.  
